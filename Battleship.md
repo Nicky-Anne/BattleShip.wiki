@@ -104,6 +104,10 @@ This file handles the drawing and user interactions from the menus in the game. 
 * UtilityFunctions.vb : 
 This file includes a number of utility methods for drawing and interacting with mouse. 
 
+## Coding Standards
+CamelCase
+
+
 ## Functional Issues (What works the way it should and what doesn't)
 **What works
 * The music at the beginning
