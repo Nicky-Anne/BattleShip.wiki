@@ -105,7 +105,8 @@ This file handles the drawing and user interactions from the menus in the game. 
 This file includes a number of utility methods for drawing and interacting with mouse. 
 
 ## Coding Standards
-CamelCase
+* Using uppercase to define constant names
+* CamelCase
 
 
 ## Functional Issues (What works the way it should and what doesn't)
