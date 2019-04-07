@@ -133,6 +133,10 @@ e.g string address, tells us that this string stores addresses.
 e.g for (int i = 0; i < 5; i++) {}  
 9. Do not use variable names that resemble keywords because this may cause confusion and result in some errors. 
 10. Curly braces "{}" should be in the same level as the code outside the braces. 
+
+### Example
+![Curlybraces example](https://user-images.githubusercontent.com/48523186/55680461-5205a900-594c-11e9-9962-059a097d00af.PNG)
+
 ## Functional Issues (What works the way it should and what doesn't)
 **What works
 * The music at the beginning
