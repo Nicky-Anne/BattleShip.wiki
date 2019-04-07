@@ -105,10 +105,34 @@ This file handles the drawing and user interactions from the menus in the game. 
 This file includes a number of utility methods for drawing and interacting with mouse. 
 
 ## Coding Standards
-* Using uppercase to define constant names
-* CamelCase
-
-
+1.  Using uppercase to define constant names
+2.  camelCase
+Used for:
+* Method arguments
+* Local variables
+* Field name
+3.  PascalCase
+Used for:
+* Class name
+* Constructor name
+* Method name
+* Properties name
+* Enum Type name
+4.  Indentation
+* It shows the scope or blocks in the code clearly
+* This makes the code easier to read and maintain
+* Easy to understand
+5. Comments
+* These explain why we have certain functions and used of certain attributes in the code.
+* It's not necessary to put comments on every line as this will make the code more messy and hard to read.
+6. Do not use an "Enum" suffix in enum type names 
+e.g public enum ColourEnum
+7. Use meaningful descriptive word to name variables, methods and classes. So that people can get a rough idea of what the variable or class is for just from reading the name.
+e.g string address, tells us that this string stores addresses.
+8. Do not use single characters for variable like a, b , c but one exception for this is in a loop.
+e.g for (int i = 0; i < 5; i++) {}  
+9. Do not use variable names that resemble keywords because this may cause confusion and result in some errors. 
+10. Curly braces "{}" should be in the same level as the code outside the braces. 
 ## Functional Issues (What works the way it should and what doesn't)
 **What works
 * The music at the beginning
