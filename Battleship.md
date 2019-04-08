@@ -116,7 +116,9 @@ Used for:
 * Class name
 * Constructor name
 * Method name
+* Constant name
 * Properties name
+* Delegate name
 * Enum Type name
 4.  Indentation
 * It shows the scope or blocks in the code clearly
@@ -127,12 +129,31 @@ Used for:
 * It's not necessary to put comments on every line as this will make the code more messy and hard to read.
 6. Do not use an "Enum" suffix in enum type names 
 e.g public enum ColourEnum
-7. Use meaningful descriptive word to name variables, methods and classes. So that people can get a rough idea of what the variable or class is for just from reading the name.
+7. Use singular names for enums.
+8. Do not explicitly specify a type of an enum or values of enums (eg: north=1)
+9. Use meaningful descriptive word to name variables, methods and classes. So that people can get a rough idea of what the variable or class is for just from reading the name.
 e.g string address, tells us that this string stores addresses.
-8. Do not use single characters for variable like a, b , c but one exception for this is in a loop.
+10. Use predefined type name (int, float, string) not Int32, Single, String.
+11. Use implicit type var fir local variable declaration.
+12. Use noun or noun phase to name a class.
+13. Declare all member variable at the top of class, with static variables at very top.
+14. Do prefix interfaces with the letter I. (for example: public interface IShape).
+15. Name source files according main classes.
+16. organize namespace with clearly defined structure.
+17. Do use suffix EventArgs at creation of the new classes comprising the information on event.
+18. Name event handler and use two parameter for it.
+19. Use suffix exception at creation of the new classes comprising the information
+20. Do not use Hungarian notation or other type identification in identifier.
+21. Do not use Screaming caps for constant or readonly variables.
+22. Avoid using Abbreviation.
+23. Do not use PascalCasing for abbreviations 3 characters or more
+24. Do not use underscore in identifier.
+25. Do not use single characters for variable like a, b , c but one exception for this is in a loop.
 e.g for (int i = 0; i < 5; i++) {}  
-9. Do not use variable names that resemble keywords because this may cause confusion and result in some errors. 
-10. Curly braces "{}" should be in the same level as the code outside the braces. 
+26. Do not use variable names that resemble keywords because this may cause confusion and result in some errors. 
+27. Do not use "Flag" or "Flags" suffixes in enum type names
+28. Do not create names of parameter in methods which differ only by the register.
+29. Curly braces "{}" should be in the same level as the code outside the braces. 
 
 ### Example
 ![Curlybraces example](https://user-images.githubusercontent.com/48523186/55680461-5205a900-594c-11e9-9962-059a097d00af.PNG)
