@@ -124,8 +124,10 @@ Functions Result before and after
 ![WhatsApp Image 2019-04-08 at 11 56 11 PM](https://user-images.githubusercontent.com/48523186/55788663-4ef4ef00-5aeb-11e9-94d4-02da72603f2b.jpeg)
 
 **After**
+* We added comments to all the files
 * The file were reconverted and re-uploaded
 ![TileView](https://user-images.githubusercontent.com/48523186/55789047-228da280-5aec-11e9-8245-47888609fa41.PNG)
+* siren.wav sound was added
 
 **_tileview after fixing_**
 
