@@ -175,11 +175,15 @@ From the files there were no todo or fix me comments but we just listed a few th
 * fix the coordinates and make them more accurate
 * fix the grid
 * fix the code that have the bug of choosing the big ship then click on play button, the ships will disappear.
+* add SwinGame file appropriately.
+* add appropriate library and files.
 
 ## New Features to be added
 It can also add in feature like 
 * change the colour of the ships.
 * change the grid like the player can face-to-face with each other and it will be easily to allow the player to know what is going on with their ships
+* allow multi-player mode thus players can compete with their friends or other players around the world.
+* embedded more special effect or function. For example, can use the function to see the accurate place of enemy's ship with time limit. 
 
 
   
