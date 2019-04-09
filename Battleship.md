@@ -125,7 +125,7 @@ Functions Result before and after
 
 **After**
 * The file were reconverted and re-uploaded
-![](![TileView](https://user-images.githubusercontent.com/48523186/55789047-228da280-5aec-11e9-8245-47888609fa41.PNG))
+![TileView](https://user-images.githubusercontent.com/48523186/55789047-228da280-5aec-11e9-8245-47888609fa41.PNG)
 
 **_tileview after fixing_**
 
