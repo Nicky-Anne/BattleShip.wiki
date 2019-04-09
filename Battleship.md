@@ -117,6 +117,8 @@ Functions Result before and after
 7. TileView
 8. SeaGridAdapter
 
+![WhatsApp Image 2019-04-08 at 11 25 36 PM](https://user-images.githubusercontent.com/48523186/55787589-308df400-5ae9-11e9-8108-22d68b2e2a7e.jpeg)
+**_sample from player.cs of empty files_**
 * After re-uploading this Tile had a duplicated code 
 
 **After**
