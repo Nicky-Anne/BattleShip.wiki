@@ -104,7 +104,8 @@ This file handles the drawing and user interactions from the menus in the game. 
 * UtilityFunctions.vb : 
 This file includes a number of utility methods for drawing and interacting with mouse. 
 
-Functions Result before and after
+## Functions Result before and after
+
 **Before**
 * After converting 8 of our c# files were empty. 
 * List of the source file names are as follows:
@@ -127,9 +128,8 @@ Functions Result before and after
 * We added comments to all the files
 * The file were reconverted and re-uploaded
 ![TileView](https://user-images.githubusercontent.com/48523186/55789047-228da280-5aec-11e9-8245-47888609fa41.PNG)
-* siren.wav sound was added
-
 **_tileview after fixing_**
+* siren.wav sound was added
 
 ## Coding Standards
 1.  Using uppercase to define constant names
