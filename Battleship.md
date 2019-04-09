@@ -122,6 +122,7 @@ Functions Result before and after
 
 * After re-uploading this TileView had a duplicated code 
 ![WhatsApp Image 2019-04-08 at 11 56 11 PM](https://user-images.githubusercontent.com/48523186/55788663-4ef4ef00-5aeb-11e9-94d4-02da72603f2b.jpeg)
+
 **After**
 * The file were reconverted and re-uploaded
 
