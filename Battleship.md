@@ -104,6 +104,24 @@ This file handles the drawing and user interactions from the menus in the game. 
 * UtilityFunctions.vb : 
 This file includes a number of utility methods for drawing and interacting with mouse. 
 
+Functions Result before and after
+**Before**
+* After converting 8 of our c# files were empty. 
+* List of the source file names are as follows:
+1. Player
+2. ResultOfAttack
+3. SeaGrid
+4. Ship
+5. ShipName
+6. Tile
+7. TileView
+8. SeaGridAdapter
+
+* After re-uploading this Tile had a duplicated code 
+
+**After**
+* The file were reconverted and re-uploaded
+
 ## Coding Standards
 1.  Using uppercase to define constant names
 2.  camelCase
