@@ -207,11 +207,13 @@ From the files there were no todo or fix me comments but we just listed a few th
 
 ## New Features to be added
 It can also add in feature like 
-* change the colour of the ships.
-* change the grid like the player can face-to-face with each other and it will be easily to allow the player to know what is going on with their ships
+* change the colour of the ships.(UI)
+* change the grid like the player can face-to-face with each other and it will be easily to allow the player to know what is going on with their ships. (edit the size-enlarge)
 * allow multi-player mode thus players can compete with their friends or other players around the world.
 * embedded more special effect or function. For example, can use the function to see the accurate place of enemy's ship with time limit. 
-
+* add exit button.
+* add instruction at the menu page. (UI)
+* every player takes turn to find the ship instead of one player continue to find the ship while other one do nothing.
 
   
 
