@@ -214,6 +214,9 @@ It can also add in feature like
 * add instruction at the menu page. (UI)
 * every player takes turn to find the ship instead of one player continue to find the ship while other one do nothing.
 
-  
+Sprint 1:BurnDown chart
+![burndown chart](https://user-images.githubusercontent.com/48523186/56718944-5b777980-6772-11e9-8444-77788e5cc17b.PNG)
+
+ 
 
 
